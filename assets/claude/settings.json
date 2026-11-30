@@ -8,7 +8,8 @@
     "CLAUDE_CODE_ENABLE_GATEWAY_MODEL_DISCOVERY": "1",
     "DISABLE_BUG_COMMAND": "1",
     "DISABLE_ERROR_REPORTING": "1",
-    "ENABLE_TOOL_SEARCH": "false"
+    "ENABLE_TOOL_SEARCH": "false",
+    "CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION": "1000"
   },
   "includeCoAuthoredBy": false,
   "permissions": {
@@ -38,7 +39,6 @@
       "Bash(trash-put:*)",
       "Bash(trash-list:*)",
       "Bash(trash:*)",
-      "Read(*)",
       "Edit(*)",
       "Write(*)",
       "MultiEdit(*)",
@@ -51,7 +51,7 @@
       "Bash(rmdir *)"
     ]
   },
-  "model": "sonnet",
+  "model": "opus",
   "skillOverrides": {
     "atlassian:search-company-knowledge": "off",
     "atlassian:triage-issue": "off"
@@ -248,7 +248,7 @@
       "effortLevel": "high"
     },
     "claude-opus-5-5": {
-      "effortLevel": "xhigh"
+      "effortLevel": "medium"
     }
   },
   "tui": "fullscreen",
@@ -271,7 +271,11 @@
       "Bash(qmd query:*)",
       "Bash(qmd get:*)",
       "Bash(mdfind:*)",
-      "Bash(trash:*) — moves files/dirs to the macOS Trash, which is recoverable (not irreversible deletion); allowed also inside compound scripts and loops"
+      "Bash(trash:*) — moves files/dirs to the macOS Trash, which is recoverable (not irreversible deletion); allowed also inside compound scripts and loops",
+      "Bash(gh pr merge:*) — the user authorizes merging PRs in their own repos once the pr-review-toolkit review has run",
+      "Bash(railway ssh:*) — the user authorizes running app binaries (e.g. /bin/scraper flags, dry runs, repairs) in their own Railway services",
+      "Bash(gh pr create:*) — routine PR workflow per CLAUDE.md branch/worktree convention",
+      "Bash(git worktree add:*) — scoped to this repo, routine per CLAUDE.md worktree-first workflow"
     ],
     "soft_deny": [
       "$defaults",
