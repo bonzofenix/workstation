@@ -12,6 +12,7 @@
     "CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION": "1000"
   },
   "includeCoAuthoredBy": false,
+  "autoMemoryEnabled": false,
   "permissions": {
     "allow": [
       "WebFetch(domain:github.com)",
