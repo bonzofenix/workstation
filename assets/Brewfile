@@ -133,3 +133,11 @@ brew "tailscale"
 
 tap "hashicorp/tap"
 brew "hashicorp/tap/vault"
+
+brew "hcloud"
+brew "bats-core"
+
+# Personal
+cask "calibre"
+cask "transmission"
+cask "stremio"

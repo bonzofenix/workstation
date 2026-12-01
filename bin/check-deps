@@ -129,7 +129,7 @@ else
   fi
 
   echo "Quick fix for Homebrew packages:"
-  echo "  cd ~/workstation && brew bundle --file=assets/work/Brewfile"
+  echo "  cd ~/workstation && brew bundle --file=assets/Brewfile"
   echo ""
 
   if [ ${#MISSING_CRITICAL[@]} -gt 0 ]; then
