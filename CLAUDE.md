@@ -37,7 +37,7 @@ DEBUG=true make install    # Enable debug output
   - `osx-configurations.sh` - Configures macOS system preferences
   - `nix.sh` - Sets up Nix package manager
   - `claude-code.sh` - Installs the Claude Code CLI with `curl -fsSL https://claude.ai/install.sh | bash`; skips when `claude` is already installed
-  - `claude-configs.sh` - Links Claude settings, global CLAUDE.md, hooks, statusline and memory; runs `skills-bundle`
+  - `claude-configs.sh` - Links Claude settings, global CLAUDE.md, hooks and statusline; runs `skills-bundle`. Auto-memory is off (`autoMemoryEnabled: false`)
 
 - **`bin/`** - Custom utility scripts (50+ scripts) added to PATH
   - Git workflow: `cleanup-branches`, `cleanup-worktrees`, `delete-branch`, `worktrees`, `new-worktree`
