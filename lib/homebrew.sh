@@ -21,7 +21,7 @@ brew update
 brew upgrade
 brew cleanup
 brew trust git-duet/tap oven-sh/bun josephpage/jetpack-io hashicorp/tap yakitrak/yakitrak steipete/tap crmne/tap 2>/dev/null || true
-brew bundle --file $SCRIPT_DIR/../assets/work/Brewfile
+brew bundle --file $SCRIPT_DIR/../assets/Brewfile
 
 add_to_profile '# Homebrew Path' \
                'path=("'"$HOMEBREW_PREFIX"'/bin" $path)'

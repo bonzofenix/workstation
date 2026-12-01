@@ -31,7 +31,7 @@ DEBUG=true make install    # Enable debug output
 ### Core Components
 
 - **`lib/`** - Installation scripts that configure the development environment
-  - `homebrew.sh` - Installs Homebrew and packages from Brewfiles
+  - `homebrew.sh` - Installs Homebrew and packages from `assets/Brewfile`
   - `git.sh` - Configures git global settings and aliases
   - `configurations.sh` - Sets up dotfiles, shell configs, PATH, and symlinks configuration files
   - `osx-configurations.sh` - Configures macOS system preferences
@@ -50,8 +50,7 @@ DEBUG=true make install    # Enable debug output
   - `gitignore_global` - Global git ignore patterns
   - `config/nvim/` - Neovim configuration
   - `config/ghostty/` - Ghostty terminal configuration
-  - `work/Brewfile` - Work-specific Homebrew packages
-  - `personal/Brewfile` - Personal Homebrew packages
+  - `Brewfile` - Homebrew packages (single file for every machine)
 
 ## Key Architecture Patterns
 
@@ -60,7 +59,6 @@ DEBUG=true make install    # Enable debug output
 1. **Makefile** orchestrates the installation by calling scripts in `lib/`
 2. Each `lib/*.sh` script is independent and can be run separately
 3. Scripts use `lib/common.sh` for shared functions like `add_to_profile`
-4. Configuration is split between work and personal profiles via separate Brewfiles
 
 ### Shell Configuration
 
@@ -185,7 +183,7 @@ When modifying scripts in `bin/`:
 2. **Git config**: Modify `lib/git.sh` or run git config commands directly
 3. **TMUX**: Edit `assets/tmux.conf`
 4. **Neovim**: Edit files in `assets/config/nvim/`
-5. **Homebrew packages**: Edit `assets/work/Brewfile` or `assets/personal/Brewfile`
+5. **Homebrew packages**: Edit `assets/Brewfile`
 
 After changes to assets, re-run `make configurations` to apply.
 
