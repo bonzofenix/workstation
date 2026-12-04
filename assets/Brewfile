@@ -50,9 +50,6 @@ brew "fzf"
 # nmap
 brew "nmap"
 
-# nmap
-brew "thefuck"
-
 # gh
 brew "gh"
 

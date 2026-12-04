@@ -149,8 +149,6 @@ add_to_rc '# sets vi mode for zsh' \
                'bindkey -v'
 add_to_rc '# sets vi mode for zsh' \
           'bindkey "^R" history-incremental-search-backward'
-add_to_rc '# Adds fuck alias' \
-          'eval $(thefuck --alias)'
 add_to_rc '# Adds direnv hook' \
           'eval "$(direnv hook zsh)"'
 add_to_rc '# Disable zsh beeps' \
