@@ -47,7 +47,7 @@ return require("lazy").setup({
     event = { "BufReadPost", "BufNewFile" },
     config = function()
       require("nvim-treesitter.configs").setup({
-        ensure_installed = { "go", "lua", "python", "yaml", "gomod" , "make", "ruby", "python", "properties", "json", "bash" },
+        ensure_installed = { "go", "lua", "python", "yaml", "gomod" , "make", "ruby", "python", "properties", "json", "bash", "embedded_template", "html", "javascript", "css" },
         highlight = { enable = true },
         indent = { enable = true },
         fold = { enable = true },
