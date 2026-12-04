@@ -44,7 +44,7 @@
       "Read(~/workspace/**)",
       "Edit(./**)",
       "Write(./**)",
-      "MultiEdit(*)",
+      "MultiEdit(./**)",
       "Grep",
       "Glob"
     ],
