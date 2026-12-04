@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Calm Tab",
+  "version": "1.0.0",
+  "description": "A quiet new-tab page: clock, greeting, today's focus and a short to-do list. Stored locally. No network, no tracking.",
+  "permissions": ["storage"],
+  "chrome_url_overrides": { "newtab": "newtab.html" },
+  "minimum_chrome_version": "120"
+}

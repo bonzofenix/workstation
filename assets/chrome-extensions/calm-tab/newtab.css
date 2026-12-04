@@ -1,0 +1,46 @@
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, sans-serif;
+  color: #fff;
+  background: var(--sky, linear-gradient(160deg, #1e3a5f, #0f172a));
+  display: flex; align-items: center; justify-content: center;
+  text-shadow: 0 1px 12px rgba(0,0,0,.25);
+  transition: background 2s;
+}
+body.dawn    { --sky: linear-gradient(160deg, #f6a57a, #7a5c9e 60%, #2b2f5a); }
+body.day     { --sky: linear-gradient(160deg, #4f9ad8, #2c6aa6 55%, #1c3f66); }
+body.evening { --sky: linear-gradient(160deg, #e0745a, #8a3f6b 55%, #2a2348); }
+body.night   { --sky: linear-gradient(160deg, #1e293b, #0f172a 60%, #020617); }
+
+main { text-align: center; }
+#clock { font-size: clamp(80px, 14vw, 180px); font-weight: 600; letter-spacing: -0.04em; line-height: 1; }
+#greeting { font-size: clamp(24px, 3.4vw, 44px); font-weight: 500; margin-top: 8px; }
+#name { outline: none; border-bottom: 2px solid transparent; }
+#name:focus { border-bottom-color: rgba(255,255,255,.6); }
+
+#focus { margin-top: 56px; }
+#focus label { display: block; font-size: 22px; font-weight: 400; margin-bottom: 12px; opacity: .9; }
+#focusInput {
+  width: min(560px, 80vw); background: transparent; border: 0; border-bottom: 2px solid rgba(255,255,255,.7);
+  color: #fff; font: inherit; font-size: 26px; text-align: center; padding: 4px; outline: none;
+}
+#focusDone { font-size: 26px; display: flex; gap: 12px; align-items: center; justify-content: center; }
+#focusDone.checked #focusText { text-decoration: line-through; opacity: .6; }
+#focusCheck { width: 20px; height: 20px; accent-color: #fff; }
+#focusClear, .del { background: none; border: 0; color: #fff; opacity: .5; font-size: 20px; cursor: pointer; }
+#focusClear:hover, .del:hover { opacity: 1; }
+
+#todo { position: fixed; right: 20px; bottom: 20px; }
+#todoToggle { background: rgba(0,0,0,.25); color: #fff; border: 0; border-radius: 8px; padding: 8px 14px; font: inherit; cursor: pointer; }
+#todoPanel {
+  position: absolute; right: 0; bottom: 46px; width: 300px; background: rgba(15,23,42,.85);
+  backdrop-filter: blur(12px); border-radius: 12px; padding: 12px; text-shadow: none;
+}
+#todoList { list-style: none; margin: 0 0 8px; padding: 0; max-height: 50vh; overflow: auto; }
+#todoList li { display: flex; gap: 8px; align-items: center; padding: 5px 0; font-size: 14px; }
+#todoList li.done span { text-decoration: line-through; opacity: .5; }
+#todoList span { flex: 1; word-break: break-word; }
+#todoInput { width: 100%; background: rgba(255,255,255,.1); border: 0; border-radius: 6px; padding: 8px; color: #fff; font: inherit; outline: none; }
+
+#quote { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); max-width: 60vw; text-align: center; font-size: 14px; opacity: .75; }
