@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Hide It",
+  "version": "1.0.0",
+  "description": "Pick an element on a page and keep it hidden. Only runs on sites you explicitly allow. No network, no tracking.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "optional_host_permissions": ["*://*/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Hide It", "default_popup": "popup.html" },
+  "minimum_chrome_version": "120"
+}

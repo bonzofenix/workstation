@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>New Tab</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'">
+<link rel="stylesheet" href="newtab.css">
+</head>
+<body>
+  <main>
+    <div id="clock">--:--</div>
+    <div id="greeting"><span id="hello">Hello</span>, <span id="name" contenteditable="true" spellcheck="false" title="Click to edit">friend</span>.</div>
+
+    <section id="focus">
+      <label for="focusInput">What's your main focus today?</label>
+      <input id="focusInput" autocomplete="off" maxlength="120">
+      <div id="focusDone" hidden>
+        <input type="checkbox" id="focusCheck"><span id="focusText"></span><button id="focusClear" title="Clear">×</button>
+      </div>
+    </section>
+  </main>
+
+  <aside id="todo">
+    <button id="todoToggle">To-do <span id="todoCount"></span></button>
+    <div id="todoPanel" hidden>
+      <ul id="todoList"></ul>
+      <input id="todoInput" placeholder="New to-do" autocomplete="off" maxlength="200">
+    </div>
+  </aside>
+
+  <footer id="quote"></footer>
+  <script src="newtab.js"></script>
+</body>
+</html>

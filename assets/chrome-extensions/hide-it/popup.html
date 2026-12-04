@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { width: 320px; margin: 0; font: 13px system-ui, sans-serif; color: #111; }
+  header { padding: 12px 14px; border-bottom: 1px solid #eee; }
+  h1 { font-size: 14px; margin: 0 0 2px; }
+  #host { color: #666; word-break: break-all; }
+  main { padding: 12px 14px; }
+  button { font: inherit; cursor: pointer; border-radius: 6px; border: 1px solid #ccc; background: #fff; padding: 6px 10px; }
+  #pick { width: 100%; background: #dc2626; color: #fff; border: 0; padding: 9px; font-weight: 600; }
+  #pick:disabled { background: #aaa; cursor: default; }
+  ul { list-style: none; padding: 0; margin: 12px 0 0; }
+  li { display: flex; gap: 8px; align-items: center; padding: 6px 0; border-top: 1px solid #f0f0f0; }
+  code { flex: 1; font-size: 11px; color: #444; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .muted { color: #888; margin-top: 10px; }
+  footer { padding: 8px 14px 12px; display: flex; justify-content: space-between; }
+  footer button { font-size: 12px; }
+</style>
+</head>
+<body>
+  <header><h1>Hide It</h1><div id="host"></div></header>
+  <main>
+    <button id="pick">Pick an element to hide</button>
+    <ul id="rules"></ul>
+    <div id="empty" class="muted">Nothing hidden on this site.</div>
+  </main>
+  <footer>
+    <button id="clear" hidden>Show everything here</button>
+    <button id="revoke" hidden>Forget this site</button>
+  </footer>
+  <script src="popup.js"></script>
+</body>
+</html>
