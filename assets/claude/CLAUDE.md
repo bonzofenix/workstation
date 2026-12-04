@@ -41,3 +41,11 @@ directly to the default branch.
 Never use `rm` or `rmdir`. Always use `trash` so files go to the system
 Trash and can be recovered. `rm`/`rmdir` are hard-denied in settings.json;
 reaching for them just wastes a turn.
+
+## Talk simple
+
+Explain like to a smart friend, not a spec. Short plain sentences, everyday
+words. Say what broke, why, and what fixed it — in that order. Name the
+concrete thing ("claude used the tunnel") instead of abstractions. Use
+jargon only when needed, and say what it means. Prefer this over terse
+caveman fragments when explaining.
