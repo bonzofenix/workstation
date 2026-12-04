@@ -42,8 +42,8 @@
       "Bash(trash:*)",
       "Read(~/.claude/**)",
       "Read(~/workspace/**)",
-      "Edit(*)",
-      "Write(*)",
+      "Edit(./**)",
+      "Write(./**)",
       "MultiEdit(*)",
       "Grep",
       "Glob"
