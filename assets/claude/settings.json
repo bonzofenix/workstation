@@ -44,7 +44,12 @@
       "Read(~/workspace/**)",
       "Edit(./**)",
       "Grep",
-      "Glob"
+      "Glob",
+      "Bash(git push origin main)",
+      "Bash(git push -q origin main)",
+      "Bash(git push origin v*)",
+      "Bash(git push -q origin v*)",
+      "Bash(git tag -a v*)"
     ],
     "deny": [
       "Bash(rm *)",
@@ -227,7 +232,7 @@
       "effortLevel": "high"
     },
     "claude-opus-5-5": {
-      "effortLevel": "medium"
+      "effortLevel": "high"
     }
   },
   "tui": "fullscreen",
@@ -254,7 +259,8 @@
       "Bash(gh pr merge:*) — the user authorizes merging PRs in their own repos; their CLAUDE.md asks for the pr-review-toolkit review first, which this rule does not enforce",
       "Bash(railway ssh:*) — the user authorizes running app binaries (dry runs, one-off commands, repairs) in their own Railway services",
       "Bash(gh pr create:*) — routine PR workflow per CLAUDE.md branch/worktree convention",
-      "Bash(git worktree add:*) — scoped to this repo, routine per CLAUDE.md worktree-first workflow"
+      "Bash(git worktree add:*) — scoped to this repo, routine per CLAUDE.md worktree-first workflow",
+      "Bash(git push origin main / git push origin <tag>) to Alan's own GitHub repos (github.com/bonzofenix/*): Alan explicitly allows pushing straight to main and pushing release tags; no PR needed"
     ],
     "soft_deny": [
       "$defaults",
