@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+
+# Pick a Hermes profile (agent) and start a chat session with it.
+#
+#   hermes-chat            pick a profile, open the Hermes TUI
+#   hermes-chat -c         same, but resume that profile's latest session
+#   hermes-chat <args>     any other arguments go to `hermes` as they are
+#
+# Esc/Ctrl-C in the picker quits. With a single profile there is no picker.
+# Profiles are `default` plus every directory in ~/.hermes/profiles.
+
+set -euo pipefail
+
+die() { echo "hermes-chat: $*" >&2; exit 1; }
+
+command -v hermes >/dev/null || die "hermes not found in PATH"
+
+profiles=(default)
+for dir in ~/.hermes/profiles/*/; do
+  [[ -d "$dir" ]] && profiles+=("$(basename "$dir")")
+done
+
+profile=default
+if (( ${#profiles[@]} > 1 )); then
+  command -v gum >/dev/null || die "gum not found; run: brew install gum"
+  status=0
+  profile="$(gum choose --header "Chat with" "${profiles[@]}")" || status=$?
+  case "$status" in
+    0)     ;;
+    1|130) exit 0 ;;  # Esc / Ctrl-C
+    *)     die "gum failed (exit $status)" ;;
+  esac
+fi
+
+exec hermes -p "$profile" --tui "$@"
