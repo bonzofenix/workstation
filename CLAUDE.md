@@ -42,6 +42,7 @@ DEBUG=true make install    # Enable debug output
 - **`bin/`** - Custom utility scripts (50+ scripts) added to PATH
   - Git workflow: `cleanup-branches`, `cleanup-worktrees`, `delete-branch`, `worktrees`, `new-worktree`
   - AI-powered: `autodiff`, `autorefactor`, `claude-cost`
+  - Hermes: `hermes-chat` (pick a profile, then open the Hermes TUI with it)
   - Development: `bosh-*`, `cf-*` scripts
 
 - **`assets/`** - Configuration files and dotfiles
